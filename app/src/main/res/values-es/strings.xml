@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quesadilla</string>
+    <string name="first_number">primer numero</string>
+    <string name="second_number">segundo numero</string>
+    <string name="aditionman_msg">suma</string>
+    <string name="enter_numbers_msg">por favor ingrese los 2 valores</string>
+    <string name="addition_msg">suma</string>
+    <string name="subtraction_msg">resta</string>
+    <string name="multiplication_msg">multiplicacion</string>
+</resources>

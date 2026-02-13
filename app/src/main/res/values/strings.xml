@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Quesadilla</string>
+    <string name="first_number">First number</string>
+    <string name="second_number">Second number</string>
+    <string name="aditionman_msg">OK</string>
+    <string name="enter_numbers_msg">please, enter both number</string>
+    <string name="addition_msg">addition</string>
+    <string name="multiplication_msg">multiplication</string>
+    <string name="subtraction_msg">subtraction</string>
+    <string name="division_msg">division</string>
+</resources>
